@@ -1,5 +1,4 @@
 ## Hi there 👋
-# Hi there, I'm [Bareera Tahir] 👋
 
 I'm a **[Student of BS CS]** based in **[Federal Urdu University Islamabad]**, currently exploring **[Python, AI]** and building projects that **[require Artificial Intelligence, Machine Learning]**.
 
@@ -20,4 +19,4 @@ I'm a **[Student of BS CS]** based in **[Federal Urdu University Islamabad]**, c
 - **[ML, DL]** 
 
 ## Connect With Me
-- [Email](bareeraisrar5@gmail.com)
+- [Email](fastian524@gmail.com)
