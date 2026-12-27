@@ -15,9 +15,9 @@ I'm a **[Student of BS CS]** based in **[Federal Urdu University Islamabad]**, c
 - **Tools & Platforms:** Git, GitHub, VS Code
 
 ## What I Like
-- **[Automation]** (e.g., automation, game dev, web design)
-- **[AI]** (e.g., open source, AI, hardware tinkering)
-- **[ML, DL]** (e.g., music, gaming, reading)
+- **[Automation]** 
+- **[AI]** 
+- **[ML, DL]** 
 
 ## Connect With Me
 - [Email](bareeraisrar5@gmail.com)
